@@ -5,11 +5,12 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "jest",
     "lint": "eslint ."
   },
   "dependencies": {
+    "native-base": "^2.15.2",
     "react": "17.0.1",
     "react-native": "0.64.2"
   },
